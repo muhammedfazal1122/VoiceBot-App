@@ -1,0 +1,19 @@
+
+
+
+
+// # Terminal 1: Python Agent
+// cd ~/Desktop/ReactNative/VoiceBotApp/agent-starter-python
+// uv run python src/agent.py dev
+
+// # Terminal 2: Token Server
+// cd ~/Desktop/ReactNative/VoiceBotApp/livekit-token-server
+// node server.js
+
+// # Terminal 3: Bridge Server
+// cd ~/Desktop/ReactNative/VoiceBotApp/livekit-token-server
+// node bridge.js
+
+// # Terminal 4: Expo Frontend
+// cd ~/Desktop/ReactNative/VoiceBotApp
+// npx expo start
